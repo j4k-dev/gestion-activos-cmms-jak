@@ -19,8 +19,10 @@ jobs:
       - name: Instalar Node y dependencias
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
-          cache: "npm"
+          node-version: "22"
+
+      - name: Instalar paquetes
+        run: npm install
 
       - name: Ejecutar pruebas
         run: npx vitest run
