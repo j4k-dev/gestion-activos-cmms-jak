@@ -57,6 +57,9 @@ export function App() {
   return (
     <main style={{ maxWidth: 1100, margin: '0 auto', padding: 24, fontFamily: 'sans-serif' }}>
       <h1>Plataforma CMMS — Control de Activos</h1>
+      <p style={{ color: '#555', marginTop: '-10px', marginBottom: '20px' }}>
+  <strong>Integrantes:</strong> Joaquin Altamirano, Omar baraza, Francisco Jimenes
+</p>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginBottom: 24 }}>
         <div><strong>Originales:</strong> {resultado.historial.totalOriginales}</div>
