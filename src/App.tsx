@@ -57,9 +57,11 @@ export function App() {
   return (
     <main style={{ maxWidth: 1100, margin: '0 auto', padding: 24, fontFamily: 'sans-serif' }}>
       <h1>Plataforma CMMS — Control de Activos</h1>
-      <p style={{ color: '#555', marginTop: '-10px', marginBottom: '20px' }}>
-  <strong>Integrantes:</strong> Joaquin Altamirano, Omar baraza, Francisco Jimenes
-</p>
+      <div style={{ color: '#555', marginTop: '-10px', marginBottom: '20px', lineHeight: '1.6' }}>
+        <p style={{ margin: 0 }}><strong>Integrantes:</strong> Joaquín Altamirano, Omar Baraza, Francisco Jiménez</p>
+        <p style={{ margin: 0 }}><strong>Carrera:</strong> Ingeniería en Mantenimiento Industrial</p>
+        <p style={{ margin: 0 }}><strong>Profesor:</strong> Alejandro Badilla</p>
+      </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginBottom: 24 }}>
         <div><strong>Originales:</strong> {resultado.historial.totalOriginales}</div>
